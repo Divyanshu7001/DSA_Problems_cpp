@@ -26,6 +26,7 @@
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 | [4033-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/4033-longest-subsequence-with-non-zero-bitwise-xor) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/4078-maximum-alternating-sum-of-squares) |
+| [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [4184-minimum-operations-to-sort-a-permutation](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/4184-minimum-operations-to-sort-a-permutation) |
 | [4256-construct-uniform-parity-array-i](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/4256-construct-uniform-parity-array-i) |
 | [4257-sum-of-sortable-integers](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/4257-sum-of-sortable-integers) |
@@ -166,6 +167,7 @@
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/3562-maximum-score-of-non-overlapping-intervals) |
+| [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Tree
 |  |
 | ------- |
