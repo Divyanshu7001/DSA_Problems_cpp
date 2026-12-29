@@ -21,6 +21,7 @@
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/3562-maximum-score-of-non-overlapping-intervals) |
 | [3799-unique-3-digit-even-numbers](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/3799-unique-3-digit-even-numbers) |
 | [3823-count-islands-with-total-value-divisible-by-k](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/3823-count-islands-with-total-value-divisible-by-k) |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
 | [3869-smallest-index-with-digit-sum-equal-to-index](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/3869-smallest-index-with-digit-sum-equal-to-index) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/3870-minimum-moves-to-clean-the-classroom) |
@@ -71,6 +72,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 | [4033-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/4033-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Hash Table
@@ -167,6 +169,7 @@
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/3562-maximum-score-of-non-overlapping-intervals) |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
 | [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Tree
 |  |
@@ -287,4 +290,16 @@
 |  |
 | ------- |
 | [1396-count-servers-that-communicate](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/1396-count-servers-that-communicate) |
+## Graph Theory
+|  |
+| ------- |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
