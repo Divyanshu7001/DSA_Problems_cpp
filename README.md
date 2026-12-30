@@ -13,6 +13,7 @@
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [1793-minimum-moves-to-make-array-complementary](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/1793-minimum-moves-to-make-array-complementary) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/2210-find-target-indices-after-sorting-array) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/2212-removing-minimum-and-maximum-from-array) |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/2349-check-if-there-is-a-valid-parentheses-string-path) |
@@ -84,6 +85,7 @@
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [1793-minimum-moves-to-make-array-complementary](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/1793-minimum-moves-to-make-array-complementary) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/2163-kth-distinct-string-in-an-array) |
 | [3799-unique-3-digit-even-numbers](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/3799-unique-3-digit-even-numbers) |
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/3870-minimum-moves-to-clean-the-classroom) |
@@ -147,6 +149,7 @@
 | [1648-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/1648-minimum-insertions-to-balance-a-parentheses-string) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/2361-calculate-digit-sum-of-a-string) |
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
@@ -290,6 +293,7 @@
 |  |
 | ------- |
 | [1396-count-servers-that-communicate](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/1396-count-servers-that-communicate) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/Divyanshu7001/DSA_Problems_cpp/tree/master/2163-kth-distinct-string-in-an-array) |
 ## Graph Theory
 |  |
 | ------- |
